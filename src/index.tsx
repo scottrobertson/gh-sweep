@@ -1,5 +1,5 @@
 import { execSync } from "node:child_process";
-import { Box, render, Text, useApp, useInput, useStdout } from "ink";
+import { Box, render, Text, useApp, useInput, useWindowSize } from "ink";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import {
   archiveRepo,
@@ -182,8 +182,7 @@ function ActionBar({
 
 function App() {
   const { exit } = useApp();
-  const { stdout } = useStdout();
-  const termHeight = stdout.rows ?? 24;
+  const { rows: termHeight } = useWindowSize();
   const [allRepos, setAllRepos] = useState<Repo[]>([]);
   const [loading, setLoading] = useState(true);
   const [current, setCurrent] = useState(0);

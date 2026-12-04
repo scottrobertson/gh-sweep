@@ -24,17 +24,17 @@ gh-sweep tries to get a token from the GitHub CLI first (`gh auth token`), then 
 
 Run `gh-sweep` and use the keyboard to navigate:
 
-| Key | Action |
-|-----|--------|
-| `↑` `↓` | Navigate the repo list |
-| `v` | Open repo in browser |
-| `a` | Archive repo |
-| `u` | Unarchive repo |
-| `d` | Delete repo |
-| `s` | Skip repo |
-| `f` | Filter repos (all, public, private, sources, forks, archived) |
-| `r` | Reload repo list |
-| `q` | Quit |
+| Key     | Action                                                        |
+| ------- | ------------------------------------------------------------- |
+| `↑` `↓` | Navigate the repo list                                        |
+| `v`     | Open repo in browser                                          |
+| `a`     | Archive repo                                                  |
+| `u`     | Unarchive repo                                                |
+| `d`     | Delete repo                                                   |
+| `s`     | Skip repo                                                     |
+| `f`     | Filter repos (all, public, private, sources, forks, archived) |
+| `r`     | Reload repo list                                              |
+| `q`     | Quit                                                          |
 
 ## Releasing
 
