@@ -1,19 +1,10 @@
 import type { Repo } from "./github.js";
 
 export type Result =
-  | "skipped"
-  | "archived"
-  | "deleted"
-  | "unarchived"
-  | "error";
+  "skipped" | "archived" | "deleted" | "unarchived" | "error";
 export type Status = Result | "archiving..." | "deleting..." | "unarchiving...";
 export type Filter =
-  | "all"
-  | "public"
-  | "private"
-  | "sources"
-  | "forks"
-  | "archived";
+  "all" | "public" | "private" | "sources" | "forks" | "archived";
 
 export const FILTERS: Filter[] = [
   "all",
